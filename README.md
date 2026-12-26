@@ -17,6 +17,7 @@ Een studie-app voor Windows. Je zet je leerstof erin, en de app onthoudt wat je 
 - [Je gegevens](#je-gegevens)
 - [Veelgestelde vragen](#veelgestelde-vragen)
 - [Iets melden](#iets-melden)
+- [Licentie](#licentie)
 
 ## Installeren
 
@@ -146,7 +147,7 @@ De volledige lijst staat bij Instellingen, Sneltoetsen. De meeste kan je daar oo
 ## Veelgestelde vragen
 
 **Is de app gratis?**
-Ja.
+Ja. Je mag ze ook doorgeven, zolang je er niets aan verandert.
 
 **Werkt ze op Mac, iPhone of Android?**
 Nee, voorlopig enkel op Windows.
@@ -163,6 +164,10 @@ Bij Instellingen, App en updates. Je kiest zelf of je vakken en voortgang ook we
 ## Iets melden
 
 Werkt er iets niet, of heb je een idee? Klik in de app op Instellingen, Hulp, **Probleem melden**, of maak hier een [nieuwe melding](https://github.com/Kubje/StudyWithDaddy/issues/new). Meldingen zijn openbaar, dus zet er geen persoonlijke gegevens in.
+
+## Licentie
+
+StudyWithDaddy is gratis te gebruiken en je mag het installatieprogramma ongewijzigd doorgeven. Verkopen, aangepaste versies verspreiden of de app als eigen werk uitbrengen mag niet. De volledige tekst staat in [LICENSE.md](LICENSE.md).
 
 ## Met dank aan
 
