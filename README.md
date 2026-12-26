@@ -87,7 +87,7 @@ Blokken, Snake, Flappy, Pong, Blast, Barricade en Walls, met geluid dat je kan u
 
 ![De app in het lichte thema](afbeeldingen/uiterlijk.jpg)
 
-Kies licht of donker, een kleurenset of je eigen foto als achtergrond, de accentkleur, het glaseffect en de tekstgrootte. Ook de sneltoetsen kan je zelf kiezen.
+Kies licht of donker, een kleurenset, lijnen op de achtergrond, een bewegende achtergrond of je eigen foto. Ook de accentkleur, het glaseffect, de tekstgrootte en de sneltoetsen kies je zelf. Een bewegende achtergrond vraagt meer van je computer. Daarom valt ze stil tijdens een oefenreeks of een spel en als je een ander programma gebruikt.
 
 ## Zelf vragen en kaarten toevoegen
 
