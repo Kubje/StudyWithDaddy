@@ -120,6 +120,8 @@ You write formulas between dollar signs, such as `$x^2$` or `$\frac{a}{b}$`.
 - **Sharing:** click the three dots next to a subject or subfolder and choose **Export**. You get a file ending in `.swd.json`. Your progress is not in it, your notes and tasks are.
 - **Importing:** click **Import** on the left, or drag the file into the window. You can turn it into a new subject or add it to an existing one. Your own content and progress stay as they are.
 
+- **Creating with Claude:** click **Import**, **Create a subject with Claude**, and drag in your course material, slides or photos. The Claude app opens with the instructions filled in, and you send them yourself. When the subject is ready, StudyWithDaddy notices the file and asks whether you want to review it. You need the Claude app, your own Claude account and the `studywithdaddy-vakmaker` skill.
+
 Only share study material that you made yourself or are allowed to share.
 
 ## Shortcuts
@@ -141,6 +143,7 @@ You find the full list in Settings, Shortcuts. You can change most of them there
 
 - Your subjects and progress are only on your own computer, in `%APPDATA%\StudyWithDaddy 2`. You don't need an account.
 - The app only uses the internet to look for updates, or when you open a link or send a report yourself.
+- If you create a subject with Claude, your files go to Claude under your own account. The app then checks your Downloads folder for the finished file, for a day at most. It never looks there otherwise.
 - Every day you open the app, it saves a backup. The last fourteen are kept.
 - Want to take your subjects to another computer? Make a backup in Settings, Data and restore it there.
 
