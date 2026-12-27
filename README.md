@@ -13,6 +13,7 @@ A study app for Windows. You put your study material in it, and the app remember
 - [What can you do with it?](#what-can-you-do-with-it)
 - [Adding your own questions and cards](#adding-your-own-questions-and-cards)
 - [Sharing and importing subjects](#sharing-and-importing-subjects)
+- [Creating a subject with Claude](#creating-a-subject-with-claude)
 - [Shortcuts](#shortcuts)
 - [Your data](#your-data)
 - [Frequently asked questions](#frequently-asked-questions)
@@ -120,9 +121,29 @@ You write formulas between dollar signs, such as `$x^2$` or `$\frac{a}{b}$`.
 - **Sharing:** click the three dots next to a subject or subfolder and choose **Export**. You get a file ending in `.swd.json`. Your progress is not in it, your notes and tasks are.
 - **Importing:** click **Import** on the left, or drag the file into the window. You can turn it into a new subject or add it to an existing one. Your own content and progress stay as they are.
 
-- **Creating with Claude:** click **Import**, **Create a subject with Claude**, and drag in your course material, slides or photos. The Claude app opens with the instructions filled in, and you send them yourself. When the subject is ready, StudyWithDaddy notices the file and asks whether you want to review it. You need the Claude app, your own Claude account and the `studywithdaddy-vakmaker` skill.
-
 Only share study material that you made yourself or are allowed to share.
+
+## Creating a subject with Claude
+
+Claude, the AI assistant by Anthropic, can turn your course material into a subject with questions, flashcards, a cheat sheet and calculators. StudyWithDaddy is not made by or affiliated with Anthropic.
+
+**You need** version 2.6 or later of StudyWithDaddy, your own Claude account and, preferably, the Claude app for Windows. It counts towards your usage limit in Claude.
+
+**Add the skill once.** A skill is a set of instructions that teaches Claude how to make a good subject for this app.
+
+1. Download [studywithdaddy-vakmaker.zip](https://github.com/Kubje/StudyWithDaddy/raw/main/skill/studywithdaddy-vakmaker.zip). Don't unzip it.
+2. In Claude, open **Settings**, **Capabilities** and turn on **Code execution and file creation**.
+3. Click **Plugins** in the sidebar, then **Add** and **Upload plugin**, and choose the ZIP file. Do you see **Customize** instead of Plugins? Open it, go to **Skills**, click **+** and choose **Create skill**, **Upload a skill**.
+
+*Vakmaker* is Dutch for "subject maker"; the skill itself is in English. Claude answers in your language and writes the questions in the language of your course. The ZIP file contains only instructions, an example and a script that builds and checks the subject. You can look inside the ZIP file before you add it. You may use it and pass it on for free, under the same terms as the app.
+
+**Then, for every subject:**
+
+1. In StudyWithDaddy, click **Import** and **Create a subject with Claude**, or drag a PDF into the window.
+2. Choose where it should go and click **Open Claude**. Claude opens with your files and the instructions filled in. You send them yourself.
+3. When the subject is ready, StudyWithDaddy notices the file and asks whether you want to review it.
+
+Large courses work best one chapter at a time. Claude can make mistakes, so check the questions against your course material.
 
 ## Shortcuts
 
