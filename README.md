@@ -2,7 +2,9 @@
 
 A study app for Windows. You put your study material in it, and the app remembers what you know, what went wrong and when something should come back. Everything works offline and stays on your own computer.
 
-**[Download the latest version](https://github.com/Kubje/StudyWithDaddy/releases/latest)** for Windows 10 and 11 (64-bit), in English and Dutch
+<a href="https://kubje.github.io/StudyWithDaddy/"><img src="images/download.png" alt="Download for Windows" width="300"></a>
+
+Free, for Windows 10 and 11 (64-bit), in English and Dutch
 
 ![The Today screen](images/today.jpg)
 
@@ -22,7 +24,7 @@ A study app for Windows. You put your study material in it, and the app remember
 
 ## Installing
 
-1. Go to the [latest version](https://github.com/Kubje/StudyWithDaddy/releases/latest) and download the file `StudyWithDaddy-Setup-….exe`. You don't need the other files.
+1. Go to the [download page](https://kubje.github.io/StudyWithDaddy/) and click **Download for Windows**. Or [download the file directly](https://github.com/Kubje/StudyWithDaddy/releases/download/v2.6.1/StudyWithDaddy-Setup-2.6.1.exe).
 2. Open it. Does Windows say it doesn't recognise the app? Choose **More info** and then **Run anyway**. You get that message because the app has no paid certificate.
 3. Follow the steps. The app is then in your Start menu, and on your desktop too if you like.
 

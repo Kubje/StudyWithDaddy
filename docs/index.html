@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Download StudyWithDaddy</title>
+<meta name="description" content="A free study app for Windows that remembers what you know and brings back what you got wrong. One button, one file.">
+<meta property="og:title" content="Download StudyWithDaddy">
+<meta property="og:description" content="A free study app for Windows that remembers what you know and brings back what you got wrong.">
+<meta property="og:image" content="https://kubje.github.io/StudyWithDaddy/app-dark.jpg">
+<meta property="og:url" content="https://kubje.github.io/StudyWithDaddy/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="icon.png">
+<style>
+@font-face{font-family:Inter;src:url(inter.woff2) format("woff2");font-weight:100 900;font-display:swap}
+@font-face{font-family:Gabarito;src:url(gabarito.woff2) format("woff2");font-weight:400 900;font-display:swap}
+:root{color-scheme:light dark;--bg:light-dark(#e9e4f6,#17101f);--t1:light-dark(#231a2e,#f6f2fa);--t2:light-dark(#463b54,#d3c9de);
+ --card:light-dark(rgb(255 255 255/.72),rgb(30 21 42/.72));--line:light-dark(rgb(60 30 90/.13),rgb(255 255 255/.13));--soft:light-dark(rgb(70 30 110/.07),rgb(255 255 255/.08));
+ --a:#a13fd6;--ah:#8f31c3;--ai:light-dark(#8425b8,#d59bff);
+ --p1:light-dark(#ffb9dc,#7a1552);--p2:light-dark(#bfc0ff,#3a3298);--p3:light-dark(#ffb9ba,#6f1626);--p4:light-dark(#a5ecd0,#0a5a40)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;color:var(--t1);background:var(--bg);font:17px/1.55 Inter,"Segoe UI",system-ui,sans-serif;overflow-x:clip;position:relative;min-height:100vh}
+body::before{content:"";position:absolute;inset:0;z-index:-1;background:
+ radial-gradient(60rem 42rem at 4% 0,var(--p1),transparent 70%),radial-gradient(60rem 42rem at 98% 4%,var(--p2),transparent 70%),
+ radial-gradient(56rem 40rem at 94% 100%,var(--p3),transparent 70%),radial-gradient(56rem 40rem at 0 100%,var(--p4),transparent 70%)}
+h1,h2,h3,p,ol{margin:0;padding:0}
+h1,h2,h3{font-family:Gabarito,Inter,"Segoe UI",sans-serif;line-height:1.08;text-wrap:balance}
+a{color:var(--ai)}
+:focus-visible{outline:3px solid var(--ai);outline-offset:3px;border-radius:8px}
+.w{width:min(1200px,100% - 40px);margin-inline:auto}
+[hidden]{display:none!important}
+
+.top{display:grid;grid-template-columns:minmax(0,27rem) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:center;padding-block:clamp(36px,7vh,84px) clamp(36px,6vh,72px)}
+.logo{width:76px;height:76px;display:block;margin-bottom:22px}
+h1{font-size:clamp(38px,5vw,54px);font-weight:800;letter-spacing:-.01em}
+.lead{margin-top:16px;font-size:19px;color:var(--t2)}
+.go{margin-top:30px;display:flex;align-items:center;justify-content:center;gap:14px;width:100%;min-height:72px;padding:14px 26px;border:0;border-radius:36px;background:var(--a);color:#fff;font:700 21px/1.2 Inter,"Segoe UI",sans-serif;text-decoration:none;cursor:pointer;box-shadow:0 14px 34px -14px var(--a),inset 0 1px 0 rgb(255 255 255/.3);transition:background .15s,transform .15s}
+.go:hover{background:var(--ah)}.go:active{transform:scale(.985)}
+.go:focus-visible{border-radius:36px}
+.go svg{flex:none}
+.facts{margin-top:14px;text-wrap:balance;text-align:center;font-size:15px;color:var(--t2)}
+.note{margin-top:18px;padding:14px 18px;border-radius:18px;background:var(--card);border:1px solid var(--line);font-size:16px}
+.note b{display:block}
+.shot{display:block;width:max(100%,46rem);border-radius:20px;border:1px solid var(--line);box-shadow:0 34px 80px -34px rgb(20 5 40/.65)}
+.shot img{display:block;width:100%;height:auto;border-radius:19px}
+
+.how{padding-block:8px 56px;scroll-margin-top:20px}
+h2{font-size:clamp(27px,3.2vw,36px);font-weight:750}
+.steps{list-style:none;margin-top:22px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.62fr) minmax(0,1fr);gap:18px}
+.steps>li{display:flex;flex-direction:column;border-radius:26px;background:var(--card);border:1px solid var(--line);padding:24px}
+h3{font-size:22px;font-weight:700}
+.steps p{margin-top:8px;color:var(--t2);font-size:16px}
+.steps p b{color:var(--t1)}
+.pic{margin-top:auto;padding-top:22px}
+.small{font-size:15px!important}
+
+.file{display:flex;align-items:center;gap:12px;padding:14px;border-radius:14px;background:light-dark(#fff,#2b2136);border:1px solid var(--line);font-size:14px;line-height:1.35;overflow-wrap:anywhere}
+.file img{width:38px;height:38px;flex:none}
+.file b{display:block;font-weight:600}.file span{color:var(--t2)}
+.win{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.win div{position:relative;display:flex;flex-direction:column;min-height:164px;padding:16px;border-radius:8px;background:#0b5cab;color:#fff;font:13.5px/1.4 "Segoe UI",Inter,sans-serif}
+.win strong{font-size:17px;font-weight:600;line-height:1.25;margin-bottom:14px}
+.win i{font-style:normal}
+.win .btns{margin-top:auto;display:flex;gap:10px;justify-content:flex-end;flex-wrap:wrap}
+.win .btns i{padding:5px 12px;border:1.5px solid rgb(255 255 255/.65)}
+.win .hit{align-self:flex-start;text-decoration:underline;border-radius:4px;outline:3px solid #ffd84d;outline-offset:4px;font-weight:600}
+.win .btns .hit{align-self:auto;text-decoration:none;border-color:#fff}
+.start{display:flex;align-items:center;gap:14px;padding:14px;border-radius:14px;background:light-dark(#fff,#2b2136);border:1px solid var(--line)}
+.start img{width:46px;height:46px;flex:none}
+.start b{font-weight:600;font-size:15px;overflow-wrap:anywhere}
+
+footer{border-top:1px solid var(--line);padding-block:22px 34px;font-size:15px;color:var(--t2)}
+footer .w{display:flex;flex-wrap:wrap;gap:4px 26px}
+footer a{display:inline-flex;align-items:center;min-height:40px}
+
+@media(max-width:1000px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}.steps>li:nth-child(2){grid-column:1/-1;order:-1}.steps>li:nth-child(1){order:-2;grid-column:1/-1}.steps>li:nth-child(3){grid-column:1/-1}}
+@media(max-width:860px){.top{grid-template-columns:minmax(0,1fr);padding-top:36px}.shot{width:100%;border-radius:12px}.shot img{border-radius:11px}}
+@media(max-width:480px){.w{width:calc(100% - 32px)}.logo{width:64px;height:64px;margin-bottom:16px}.go{font-size:19px;padding-inline:18px}.win{grid-template-columns:minmax(0,1fr)}.win div{min-height:140px}.steps>li{padding:20px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.go{transition:none}}
+</style>
+</head>
+<body>
+<main>
+<section class="w top">
+  <div>
+    <img class="logo" src="icon.png" alt="" width="76" height="76">
+    <h1>Download StudyWithDaddy</h1>
+    <p class="lead">A free study app for Windows. It remembers what you know and brings back what you got wrong.</p>
+    <a class="go" id="go" href="https://github.com/Kubje/StudyWithDaddy/releases/download/v2.6.1/StudyWithDaddy-Setup-2.6.1.exe">
+      <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0 5-5m-5 5-5-5M4 20h16"/></svg>
+      <span id="got">Download for Windows</span></a>
+    <button class="go" id="send" type="button" hidden>Send the link to your computer</button>
+    <p class="facts" id="facts">Windows 10 and 11, version <span data-v>2.6.1</span>, <span data-mb>109</span> MB</p>
+    <p class="note" id="note" role="status" hidden></p>
+  </div>
+  <picture class="shot"><source srcset="app-dark.jpg" media="(prefers-color-scheme:dark)"><img src="app-light.jpg" width="1440" height="860" alt="The Today screen of StudyWithDaddy, with the cards and questions to review today, tasks and exams"></picture>
+</section>
+
+<section class="w how" id="install">
+  <h2 id="howt">After downloading</h2>
+  <ol class="steps">
+    <li>
+      <h3>1. Open the file</h3>
+      <p>You find it at the top right of your browser, or in your <b>Downloads</b> folder.</p>
+      <p class="small">Does your browser hold the file back? Choose <b>Keep</b>.</p>
+      <div class="pic"><div class="file"><img src="icon.png" alt="" width="38" height="38"><div><b>StudyWithDaddy-Setup-<span data-v>2.6.1</span>.exe</b><span>Open file</span></div></div></div>
+    </li>
+    <li>
+      <h3>2. Do you see a blue window?</h3>
+      <p>Click <b>More info</b> and then <b>Run anyway</b>. Windows shows this because the app has no paid certificate. Only continue if you downloaded the file from this page.</p>
+      <div class="pic win" role="img" aria-label="Example of the blue Windows message. First click More info, then click Run anyway.">
+        <div><strong>Windows protected your PC</strong><i class="hit">More info</i><span class="btns"><i>Don't run</i></span></div>
+        <div><strong>Windows protected your PC</strong><i>Publisher: Unknown publisher</i><span class="btns"><i class="hit">Run anyway</i><i>Don't run</i></span></div>
+      </div>
+    </li>
+    <li>
+      <h3>3. Follow the steps</h3>
+      <p>The app is then in your Start menu. From now on it <b>updates itself</b>, so you never have to come back here.</p>
+      <div class="pic"><div class="start"><img src="icon.png" alt="" width="46" height="46"><b>StudyWithDaddy</b></div></div>
+    </li>
+  </ol>
+</section>
+</main>
+<footer><div class="w">
+  <a href="https://github.com/Kubje/StudyWithDaddy#readme">What can the app do?</a>
+  <a href="https://github.com/Kubje/StudyWithDaddy/issues">Report a problem</a>
+  <a href="https://github.com/Kubje/StudyWithDaddy/blob/main/LICENSE.md">Licence</a>
+</div></footer>
+<script>
+{
+  /* Nothing is measured or sent here. The page only looks at which kind of device it is on. */
+  const $ = i => document.getElementById(i), ua = navigator.userAgent;
+  const phone = /Android|iPhone|iPad|iPod|Mobile/i.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1), win = /Windows NT/.test(ua) && !phone;
+  const say = (b, t) => { const s = document.createElement("b"); s.textContent = b; $("note").replaceChildren(s, t); $("note").hidden = false; };
+  const URL_ = "https://kubje.github.io/StudyWithDaddy/";
+  if (phone) {
+    $("go").hidden = true; $("send").hidden = false; $("facts").textContent = "The app runs on computers with Windows 10 or 11";
+    $("howt").textContent = "Then, on your computer";
+    $("send").onclick = async () => {
+      try { if (navigator.share) { await navigator.share({ title: "StudyWithDaddy", url: URL_ }); return; } await navigator.clipboard.writeText(URL_); say("Link copied", "Paste it in a message to yourself and open it on your computer."); }
+      catch (e) { if (e.name !== "AbortError") say("Open this on your computer", "kubje.github.io/StudyWithDaddy"); }
+    };
+  } else if (!win) say("This computer doesn't seem to run Windows", "StudyWithDaddy only works on Windows 10 and 11.");
+  $("go").onclick = () => {
+    $("got").textContent = "Download again"; say("Your download is starting", "When it's done, follow the three steps below.");
+    setTimeout(() => $("install").scrollIntoView(), 900);
+  };
+}
+</script>
+</body>
+</html>
