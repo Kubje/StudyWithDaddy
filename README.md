@@ -1,174 +1,177 @@
 # StudyWithDaddy
 
-Een studie-app voor Windows. Je zet je leerstof erin, en de app onthoudt wat je al kent, wat fout ging en wanneer iets terug moet komen. Alles werkt zonder internet en blijft op je eigen computer.
+A study app for Windows. You put your study material in it, and the app remembers what you know, what went wrong and when something should come back. Everything works offline and stays on your own computer.
 
-**[Download de nieuwste versie](https://github.com/Kubje/StudyWithDaddy/releases/latest)** voor Windows 10 en 11 (64-bit)
+**[Download the latest version](https://github.com/Kubje/StudyWithDaddy/releases/latest)** for Windows 10 and 11 (64-bit), in English and Dutch
 
-![Het scherm Vandaag](afbeeldingen/vandaag.jpg)
+![The Today screen](images/today.jpg)
 
-## Inhoud
+## Contents
 
-- [Installeren](#installeren)
-- [Aan de slag](#aan-de-slag)
-- [Wat kan je ermee?](#wat-kan-je-ermee)
-- [Zelf vragen en kaarten toevoegen](#zelf-vragen-en-kaarten-toevoegen)
-- [Vakken delen en importeren](#vakken-delen-en-importeren)
-- [Sneltoetsen](#sneltoetsen)
-- [Je gegevens](#je-gegevens)
-- [Veelgestelde vragen](#veelgestelde-vragen)
-- [Iets melden](#iets-melden)
-- [Licentie](#licentie)
+- [Installing](#installing)
+- [Getting started](#getting-started)
+- [What can you do with it?](#what-can-you-do-with-it)
+- [Adding your own questions and cards](#adding-your-own-questions-and-cards)
+- [Sharing and importing subjects](#sharing-and-importing-subjects)
+- [Shortcuts](#shortcuts)
+- [Your data](#your-data)
+- [Frequently asked questions](#frequently-asked-questions)
+- [Reporting something](#reporting-something)
+- [Licence](#licence)
 
-## Installeren
+## Installing
 
-1. Ga naar de [nieuwste versie](https://github.com/Kubje/StudyWithDaddy/releases/latest) en download het bestand `StudyWithDaddy-Setup-….exe`. De andere bestanden heb je niet nodig.
-2. Open het. Zegt Windows dat het de app niet kent? Kies **Meer informatie** en daarna **Toch uitvoeren**. Je krijgt die melding omdat de app geen betaald certificaat heeft.
-3. Doorloop de stappen. De app staat daarna in je startmenu, en als je dat wil ook op je bureaublad.
+1. Go to the [latest version](https://github.com/Kubje/StudyWithDaddy/releases/latest) and download the file `StudyWithDaddy-Setup-….exe`. You don't need the other files.
+2. Open it. Does Windows say it doesn't recognise the app? Choose **More info** and then **Run anyway**. You get that message because the app has no paid certificate.
+3. Follow the steps. The app is then in your Start menu, and on your desktop too if you like.
 
-Updaten hoef je niet zelf te doen. De app zoekt naar nieuwe versies en haalt ze op de achtergrond binnen. Jij kiest wanneer ze herstart.
+You don't have to update the app yourself. It looks for new versions and downloads them in the background. You choose when it restarts.
 
-## Aan de slag
+## Getting started
 
-De app begint leeg. Bij de eerste start krijg je een korte rondleiding.
+The app starts out empty. The first time you open it, you get a short tour.
 
-1. Maak een **vak** met het plusje links, of importeer een vak dat je van iemand kreeg. Wil je eerst rondkijken? Open dan het voorbeeldvak.
-2. Verdeel het vak in **submappen**, bijvoorbeeld één per hoofdstuk.
-3. Vul een submap met vragen, flashcards, een spiekkaart, rekentools en notities.
-4. Vul de **datum van je examen** in. De app verdeelt nieuwe vragen dan over de dagen die je nog hebt.
-5. Open elke dag **Vandaag** en klik op **Begin**.
+1. Create a **subject** with the plus on the left, or import a subject that someone gave you. Want to look around first? Open the example subject.
+2. Divide the subject into **subfolders**, for example one per chapter.
+3. Fill a subfolder with questions, flashcards, a cheat sheet, calculators and notes.
+4. Enter the **date of your exam**. The app then spreads new questions over the days you have left.
+5. Open **Today** every day and click **Start**.
 
-## Wat kan je ermee?
+## What can you do with it?
 
-### Vandaag
+### Today
 
-Elke dag staat klaar wat je best herhaalt: kaarten die je bijna vergeet, vragen die fout gingen en een portie nieuwe leerstof. Daaronder zie je je taken, je examens en de onderdelen waar je het vaakst fouten maakt.
+Every day the app sets out what you should review: cards you are about to forget, questions you got wrong and a portion of new material. Below that you see your tasks, your exams and the topics where you make the most mistakes.
 
-### Oefenen
+### Practising
 
-![Een vraag met uitleg](afbeeldingen/vraag.jpg)
+![A question with an explanation](images/question.jpg)
 
-| Vorm | Hoe het werkt |
+| Type | How it works |
 |---|---|
-| **Oefenen** | Na elk antwoord zie je meteen de uitleg. Wat fout ging, komt later in de reeks terug. |
-| **Examen** | Op tijd, met een score op 20 en geen uitleg tot het einde. Giscorrectie of een hogere cesuur kan ook. |
-| **Flashcards** | Je draait de kaart om en geeft aan hoe goed je het wist. |
-| **Koppelen** | Zoek zo snel mogelijk de paren die bij elkaar horen. |
-| **Sprint** | Zoveel mogelijk keer juist of fout in 90 seconden. |
+| **Practise** | You see the explanation right after each answer. What you got wrong comes back later in the set. |
+| **Exam** | Timed, with a score out of 20 and no explanations until the end. Negative marking or a higher pass mark is possible too. |
+| **Flashcards** | You turn the card over and say how well you knew it. |
+| **Match** | Find the pairs that belong together as fast as you can. |
+| **Sprint** | As many true or false statements as possible in 90 seconds. |
 
-Stop je halverwege een oefenreeks of flashcards? Je reeks blijft bewaard en je gaat later verder.
+Stopping halfway through a practice set or flashcards? Your set is saved and you can continue later.
 
-### Flashcards op het juiste moment
+### Flashcards at the right moment
 
-![Een flashcard](afbeeldingen/flashcard.jpg)
+![A flashcard](images/flashcard.jpg)
 
-De app berekent per kaart wanneer je ze best terugziet, met het herhaalschema FSRS. Wat je goed kent, komt minder vaak terug. Wat moeilijk gaat, komt sneller terug. Bij de instellingen kies je een rustig, normaal of grondig ritme.
+For each card, the app works out the best moment to see it again, using the FSRS review schedule. What you know well comes back less often. What you find difficult comes back sooner. In the settings you choose a relaxed, normal or thorough pace.
 
-### Spiekkaart, rekentools en notities
+### Cheat sheet, calculators and notes
 
-- **Spiekkaart:** al je formules, regels en definities op één pagina. Je kan ze afdrukken, of jezelf laten overhoren met **Overhoor me**.
-- **Rekentools:** maak een kleine rekenmachine met je eigen formule, bijvoorbeeld U = R · I.
-- **Notities:** schrijf je samenvatting met koppen, lijsten en formules.
+- **Cheat sheet:** all your formulas, rules and definitions on one page. You can print it, or test yourself with **Quiz me**.
+- **Calculators:** make a small calculator with your own formula, for example U = R · I.
+- **Notes:** write your summary with headings, lists and formulas.
 
-### Studeertimer
+### Study timer
 
-Studeer in blokken, bijvoorbeeld 50 minuten met daarna 10 minuten pauze. De tijd telt mee in je statistieken, ook als je vroeger stopt. De timer kan als klein venstertje boven je andere programma's blijven staan, handig als je in een pdf werkt.
+Study in blocks, for example 50 minutes followed by a 10-minute break. The time counts towards your statistics, even if you stop early. The timer can stay on top of your other programs as a small window, which is handy when you are working in a PDF.
 
-### Statistieken
+### Statistics
 
-![Statistieken](afbeeldingen/statistieken.jpg)
+![Statistics](images/statistics.jpg)
 
-Bekijk hoeveel je studeerde, hoe ver je staat per vak, hoe je resultaten evolueren en welke herhalingen eraan komen.
+See how much you studied, how far along you are in each subject, how your results are developing and which reviews are coming up.
 
-### Spelletjes voor de pauze
+### Games for your break
 
-Blokken, Snake, Flappy, Pong, Blast, Barricade en Walls, met geluid dat je kan uitzetten en een lijst met records.
+Blocks, Snake, Flappy, Pong, Blast, Barricade and Walls, with sound you can turn off and a list of high scores.
 
-### Je eigen stijl
+### Your own style
 
-![De app in het lichte thema](afbeeldingen/uiterlijk.jpg)
+![The app in the light theme](images/appearance.jpg)
 
-Kies licht of donker, een kleurenset, lijnen op de achtergrond, een bewegende achtergrond of je eigen foto. Ook de accentkleur, het glaseffect, de tekstgrootte en de sneltoetsen kies je zelf. Een bewegende achtergrond vraagt meer van je computer. Daarom valt ze stil tijdens een oefenreeks of een spel en als je een ander programma gebruikt.
+Choose light or dark, a set of colours, lines in the background, a moving background or your own photo. You also choose the accent colour, the glass effect, the text size and the shortcuts. A moving background asks more of your computer. That is why it stands still during a practice set or a game, and when you use another program.
 
-## Zelf vragen en kaarten toevoegen
+## Adding your own questions and cards
 
-Open een submap en klik op **Inhoud beheren**. Je kan alles één voor één invullen, met afbeeldingen als je wil. Heb je al een lijst? Plak ze dan in één keer.
+Open a subfolder and click **Manage content**. You can enter everything one by one, with images if you like. Already have a list? Paste it all at once.
 
-**Vragen**, met een lege regel tussen elke vraag en een `*` achter het juiste antwoord:
-
-```
-Onderdeel: Diodes
-In welke richting geleidt een diode stroom?
-A) Van anode naar kathode *
-B) Van kathode naar anode
-C) In beide richtingen
-Uitleg: Een diode laat stroom maar in één richting door.
-
-Hoeveel is 12 V gedeeld door 4 Ω? => 3 A | 3A
-```
-
-**Flashcards**, één per regel, met een puntkomma tussen voorkant en achterkant. Uit Excel of Quizlet kopiëren en plakken werkt ook.
+**Questions**, with an empty line between questions and a `*` after the correct answer:
 
 ```
-aujourd'hui; vandaag
-la semaine; de week
+Topic: Diodes
+In which direction does a diode conduct current?
+A) From anode to cathode *
+B) From cathode to anode
+C) In both directions
+Explanation: A diode only lets current through in one direction.
+
+What is 12 V divided by 4 Ω? => 3 A | 3A
 ```
 
-Formules schrijf je tussen dollartekens, zoals `$x^2$` of `$\frac{a}{b}$`.
+**Flashcards**, one per line, with a semicolon between front and back. Copying and pasting from Excel or Quizlet works too.
 
-## Vakken delen en importeren
+```
+aujourd'hui; today
+la semaine; the week
+```
 
-- **Delen:** klik bij een vak of submap op de drie puntjes en kies **Exporteren**. Je krijgt een bestand dat eindigt op `.swd.json`. Je voortgang zit daar niet in, je notities en taken wel.
-- **Importeren:** klik links op **Importeren**, of sleep het bestand in het venster. Je kan er een nieuw vak van maken of een bestaand vak aanvullen. Je eigen inhoud en voortgang blijven staan.
+You write formulas between dollar signs, such as `$x^2$` or `$\frac{a}{b}$`.
 
-Deel enkel leerstof die je zelf gemaakt hebt of mag delen.
+## Sharing and importing subjects
 
-## Sneltoetsen
+- **Sharing:** click the three dots next to a subject or subfolder and choose **Export**. You get a file ending in `.swd.json`. Your progress is not in it, your notes and tasks are.
+- **Importing:** click **Import** on the left, or drag the file into the window. You can turn it into a new subject or add it to an existing one. Your own content and progress stay as they are.
 
-| Toets | Wat ze doet |
+Only share study material that you made yourself or are allowed to share.
+
+## Shortcuts
+
+| Key | What it does |
 |---|---|
-| `Ctrl + K` | Zoeken in de hele app |
-| `A` tot `F` of `1` tot `6` | Een antwoord kiezen |
-| `Enter` | Controleren of naar de volgende |
-| `Spatie` | Een flashcard omdraaien |
-| `1` tot `4` | Een flashcard beoordelen |
-| `T` | De timer instellen |
-| `P` | De timer starten of pauzeren |
-| `F11` | Volledig scherm |
+| `Ctrl + K` | Search the whole app |
+| `A` to `F` or `1` to `6` | Choose an answer |
+| `Enter` | Check, or go to the next one |
+| `Space` | Turn over a flashcard |
+| `1` to `4` | Rate a flashcard |
+| `T` | Set the timer |
+| `P` | Start or pause the timer |
+| `F11` | Full screen |
 
-De volledige lijst staat bij Instellingen, Sneltoetsen. De meeste kan je daar ook aanpassen.
+You find the full list in Settings, Shortcuts. You can change most of them there too.
 
-## Je gegevens
+## Your data
 
-- Je vakken en voortgang staan enkel op je eigen computer, in `%APPDATA%\StudyWithDaddy 2`. Er is geen account nodig.
-- De app gebruikt het internet alleen om updates te zoeken, of als jij zelf een link of een melding opent.
-- Elke dag dat je de app opent, bewaart ze een back-up. De laatste veertien blijven staan.
-- Wil je je vakken naar een andere computer brengen? Maak bij Instellingen, Gegevens een back-up en zet ze daar terug.
+- Your subjects and progress are only on your own computer, in `%APPDATA%\StudyWithDaddy 2`. You don't need an account.
+- The app only uses the internet to look for updates, or when you open a link or send a report yourself.
+- Every day you open the app, it saves a backup. The last fourteen are kept.
+- Want to take your subjects to another computer? Make a backup in Settings, Data and restore it there.
 
-## Veelgestelde vragen
+## Frequently asked questions
 
-**Is de app gratis?**
-Ja. Je mag ze ook doorgeven, zolang je er niets aan verandert.
+**Which languages does the app come in?**
+English and Dutch. You choose the language in Settings, Appearance. What you wrote yourself is not translated.
 
-**Werkt ze op Mac, iPhone of Android?**
-Nee, voorlopig enkel op Windows.
+**Is the app free?**
+Yes. You may also pass it on, as long as you don't change anything in it.
 
-**Verlies ik iets bij een update?**
-Nee, je vakken en voortgang blijven staan.
+**Does it work on Mac, iPhone or Android?**
+No, only on Windows for now.
 
-**De app voelt traag. Wat kan ik doen?**
-Zet bij Instellingen, Uiterlijk de schuif **Glasbreking** op 0 en zet **Rustige modus** aan.
+**Do I lose anything when the app updates?**
+No, your subjects and progress stay as they are.
 
-**Hoe verwijder ik de app?**
-Bij Instellingen, App en updates. Je kiest zelf of je vakken en voortgang ook weg mogen.
+**The app feels slow. What can I do?**
+In Settings, Appearance, set the **Glass refraction** slider to 0 and turn on **Calm mode**.
 
-## Iets melden
+**How do I remove the app?**
+In Settings, App and updates. You choose whether your subjects and progress are removed too.
 
-Werkt er iets niet, of heb je een idee? Klik in de app op Instellingen, Hulp, **Probleem melden**, of maak hier een [nieuwe melding](https://github.com/Kubje/StudyWithDaddy/issues/new). Meldingen zijn openbaar, dus zet er geen persoonlijke gegevens in.
+## Reporting something
 
-## Licentie
+Is something not working, or do you have an idea? In the app, click Settings, Help, **Report a problem**, or create a [new issue](https://github.com/Kubje/StudyWithDaddy/issues/new) here. Issues are public, so don't put any personal details in them.
 
-StudyWithDaddy is gratis te gebruiken en je mag het installatieprogramma ongewijzigd doorgeven. Verkopen, aangepaste versies verspreiden of de app als eigen werk uitbrengen mag niet. De volledige tekst staat in [LICENSE.md](LICENSE.md).
+## Licence
 
-## Met dank aan
+StudyWithDaddy is free to use, and you may pass on the installer unchanged. Selling it, distributing modified versions or releasing the app as your own work is not allowed. You find the full text in [LICENSE.md](LICENSE.md).
 
-Lucide (pictogrammen), Inter en Gabarito (lettertypes), FSRS (herhaalschema) en electron-updater (updates).
+## Thanks to
+
+Lucide (icons), Inter and Gabarito (fonts), FSRS (review schedule) and electron-updater (updates).
