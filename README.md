@@ -24,7 +24,7 @@ Free, for Windows 10 and 11 (64-bit), in English and Dutch
 
 ## Installing
 
-1. Go to the [download page](https://kubje.github.io/StudyWithDaddy/) and click **Download for Windows**. Or [download the file directly](https://github.com/Kubje/StudyWithDaddy/releases/download/v2.6.1/StudyWithDaddy-Setup-2.6.1.exe).
+1. Go to the [download page](https://kubje.github.io/StudyWithDaddy/) and click **Download for Windows**. Or [download the file directly](https://github.com/Kubje/StudyWithDaddy/releases/download/v2.6.2/StudyWithDaddy-Setup-2.6.2.exe).
 2. Open it. Does Windows say it doesn't recognise the app? Choose **More info** and then **Run anyway**. You get that message because the app has no paid certificate.
 3. Follow the steps. The app is then in your Start menu, and on your desktop too if you like.
 
