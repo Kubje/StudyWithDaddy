@@ -33,11 +33,14 @@ From then on the app updates itself. You choose when it restarts.
 
 Claude, the AI assistant by Anthropic, can turn your course material into a subject. You need your own Claude account and preferably the Claude app for Windows. It counts towards your usage limit there. StudyWithDaddy is not made by or affiliated with Anthropic.
 
-Claude needs a skill for this: a set of instructions that you add once.
+Claude needs a plugin for this, which you add once:
 
-1. Download [studywithdaddy-vakmaker.zip](https://github.com/Kubje/StudyWithDaddy/raw/main/skill/studywithdaddy-vakmaker.zip). Don't unzip it.
-2. In Claude, open **Settings**, **Capabilities** and turn on **Code execution and file creation**.
-3. Click **Plugins** in the sidebar, then **Add** and **Upload plugin**, and choose the ZIP file. If you see **Customize** instead of Plugins, open it, go to **Skills**, click **+** and choose **Create skill**, **Upload a skill**.
+1. In Claude, open **Settings**, **Capabilities** and turn on **Code execution and file creation**.
+2. Open **Plugins** in the sidebar. If you see **Customize** instead, open that and go to **Plugins**.
+3. Click **Add**, choose **Add marketplace** and fill in `Kubje/StudyWithDaddy`.
+4. Add the plugin **StudyWithDaddy subject maker** from the list.
+
+Does that not work? Download [the ZIP file](https://github.com/Kubje/StudyWithDaddy/raw/main/skill/studywithdaddy-vakmaker.zip), don't unzip it, and choose **Upload plugin** in step 3.
 
 Then click **Import** in StudyWithDaddy and choose **Create a subject with Claude**. Claude opens with your files and the instructions filled in, and you send them yourself. Once the subject is ready, StudyWithDaddy finds the file in your Downloads folder and asks whether you want to review it.
 

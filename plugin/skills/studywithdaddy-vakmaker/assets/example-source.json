@@ -1,0 +1,27 @@
+{
+  "subject": { "name": "Example subject: physics", "description": "Liquids", "icon": "drop", "colour": "#0EA5E9" },
+  "subfolder": "1. Pressure in liquids",
+  "topics": ["Hydrostatic pressure", "Terms"],
+  "questions": [
+    { "topic": "Hydrostatic pressure", "question": "A wide and a narrow vessel are filled with water to the same height. Where is the pressure on the bottom greatest?",
+      "options": ["It is equally great in both vessels", "In the wide vessel, because it holds more water", "In the narrow vessel, because its bottom is smaller", "That depends on the shape of the walls"],
+      "explanation": "The pressure depends only on ρ, g and h, and these are the same in both vessels.", "hint": "Which quantities appear in P = ρ · g · h?", "image": "diagram.svg" },
+    { "topic": "Hydrostatic pressure", "question": "What is the total pressure at a depth of 10 m in water, in kPa? (P₀ = 101.3 kPa, ρ = 1000 kg/m³, g = 9.81 m/s²)",
+      "answers": ["199.4"], "tolerance": 1, "check": "101.3 + 1000*9.81*10/1000",
+      "explanation": "P = P₀ + ρ · g · h = 101.3 + 98.1 = 199.4 kPa.", "hint": "Add the air pressure." },
+    { "topic": "Terms", "question": "What do you call liquids and gases together, because they can flow?", "answers": ["fluids", "fluid"], "explanation": "A fluid is a substance that can flow." }
+  ],
+  "flashcards": [
+    { "category": "Pressure", "front": "SI unit of pressure", "back": "pascal: 1 Pa = 1 N/m²" },
+    { "category": "Pressure · exam question", "front": "What is the difference between absolute pressure and gauge pressure?", "back": "Absolute pressure: measured relative to a vacuum.\nGauge pressure: the part above or below atmospheric pressure.\n\nP_absolute = P₀ + P_gauge", "back_image": "diagram.svg" }
+  ],
+  "cheat_sheet": [ { "title": "Pressure in a liquid", "label": "Pressure", "points": ["Liquid column: P = ρ · g · h", "Total pressure: P = P₀ + ρ · g · h", "Depth from the total pressure: $h = \\frac{P - P_0}{\\rho \\cdot g}$"] } ],
+  "calculators": [
+    { "name": "Pressure at a depth", "explanation": "P = P₀ + ρ · g · h",
+      "inputs": [ { "var": "rho", "label": "Density ρ", "unit": "kg/m³", "start": "1000" }, { "var": "h", "label": "Depth", "unit": "m", "start": "10" }, { "var": "p0", "label": "Air pressure", "unit": "kPa", "start": "101.3" } ],
+      "outputs": [ { "var": "pv", "label": "Liquid column", "unit": "kPa", "formula": "rho*9.81*h/1000", "decimals": 1, "expected": 98.1 }, { "label": "Total pressure", "unit": "kPa", "formula": "p0 + pv", "decimals": 1, "expected": 199.4 } ] }
+  ],
+  "notes": "# Pressure in liquids\n\n## What do you need to know?\n- P = ρ · g · h and P = P₀ + ρ · g · h\n- The difference between absolute pressure and gauge pressure\n\n**Not needed:** the derivation of the formula.",
+  "tasks": [ { "text": "Do the exercises from the textbook (they were not in the material)" } ],
+  "links": []
+}

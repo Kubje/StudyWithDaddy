@@ -1,0 +1,12 @@
+{
+  "name": "studywithdaddy",
+  "description": "The plugin for StudyWithDaddy, a free study app for Windows",
+  "owner": { "name": "Kubje", "url": "https://github.com/Kubje" },
+  "plugins": [
+    {
+      "name": "studywithdaddy",
+      "source": "./plugin",
+      "description": "Turns your course material into a subject for StudyWithDaddy, a free study app for Windows"
+    }
+  ]
+}
