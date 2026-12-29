@@ -1,7 +1,7 @@
-Fonts used on this page: Inter (inter.woff2) and Gabarito (gabarito.woff2)
+Font used on this site: Atkinson Hyperlegible Next (atkinson.woff2)
+Changed for StudyWithDaddy: the zero has no slash, because in formulas a slashed zero looks like another symbol.
 
-Copyright 2020 The Inter Project Authors (https://github.com/rsms/inter)
-Copyright 2023 The Gabarito Project Authors (https://github.com/naipefoundry/gabarito)
+Copyright 2020-2024 The Atkinson Hyperlegible Next Project Authors (https://github.com/googlefonts/atkinson-hyperlegible-next)
 
 This Font Software is licensed under the SIL Open Font License, Version 1.1.
 This license is copied below, and is also available with a FAQ at:

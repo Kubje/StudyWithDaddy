@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>StudyWithDaddy manual</title>
+<meta name="description" content="How to add questions and flashcards, practise, share subjects and set up StudyWithDaddy.">
+<meta property="og:title" content="StudyWithDaddy manual">
+<meta property="og:description" content="How to add questions and flashcards, practise, share subjects and set up the app.">
+<meta property="og:image" content="https://kubje.github.io/StudyWithDaddy/preview.jpg">
+<meta property="og:url" content="https://kubje.github.io/StudyWithDaddy/manual.html">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="icon.png">
+<link rel="stylesheet" href="site.css">
+<style>
+.page{display:grid;grid-template-columns:13rem minmax(0,44rem);gap:clamp(32px,6vw,88px);padding-block:40px 72px}
+nav{align-self:start;position:sticky;top:28px;font-size:16px}
+nav .home{display:flex;align-items:center;gap:10px;margin-bottom:20px;color:var(--t1);font-weight:700;text-decoration:none}
+nav ul{list-style:none;display:grid}
+nav li a{display:flex;align-items:center;min-height:32px;color:var(--t2);text-decoration:none}
+nav li a:hover{color:var(--t1);text-decoration:underline}
+article{display:grid;gap:14px}
+h1{margin-bottom:6px}
+h2{margin-top:36px;padding-top:26px;border-top:1px solid var(--line);scroll-margin-top:8px}
+h3{margin-top:10px}
+article ul,article ol{padding-left:1.3em;display:grid;gap:6px}
+article .shot{margin-block:8px}
+table{width:100%;border-collapse:collapse;font-size:16px}
+td,th{padding:10px 14px 10px 0;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{font-weight:700;white-space:nowrap;width:1%;padding-right:28px}
+pre{margin:0;padding:16px 18px;border-radius:8px;background:var(--card);border:1px solid var(--line);font:15px/1.5 Consolas,"Cascadia Mono",monospace;overflow-x:auto}
+code{font:.93em Consolas,"Cascadia Mono",monospace}
+kbd{display:inline-block;padding:1px 8px;border:1px solid var(--line);border-bottom-width:2px;border-radius:5px;background:var(--card);font:inherit;font-size:15px}
+@media(max-width:900px){.page{grid-template-columns:minmax(0,1fr);gap:28px;padding-block:28px 56px}nav{position:static}nav ul{grid-template-columns:repeat(auto-fill,minmax(9rem,1fr));column-gap:18px}nav li a{min-height:40px}}
+</style>
+</head>
+<body>
+<div class="w page">
+<nav aria-label="Contents">
+  <a class="home" href="./"><img src="icon.png" alt="" width="28" height="28">StudyWithDaddy</a>
+  <ul>
+    <li><a href="#start">Getting started</a></li>
+    <li><a href="#today">Today</a></li>
+    <li><a href="#practising">Practising</a></li>
+    <li><a href="#flashcards">Flashcards</a></li>
+    <li><a href="#sheet">Cheat sheet and notes</a></li>
+    <li><a href="#timer">Study timer</a></li>
+    <li><a href="#statistics">Statistics</a></li>
+    <li><a href="#adding">Adding questions</a></li>
+    <li><a href="#sharing">Sharing a subject</a></li>
+    <li><a href="#claude">Creating with Claude</a></li>
+    <li><a href="#appearance">Appearance</a></li>
+    <li><a href="#shortcuts">Shortcuts</a></li>
+    <li><a href="#data">Your data</a></li>
+  </ul>
+</nav>
+<main>
+<article>
+<h1>Manual</h1>
+<p>The app runs on Windows 10 and 11. There is no version for Mac, iPhone or Android. If you don't have it yet, start on the <a href="./">download page</a>.</p>
+
+<h2 id="start">Getting started</h2>
+<p>The app starts out empty and gives you a short tour the first time.</p>
+<ol>
+  <li>Create a <b>subject</b> with the plus on the left, or import one that someone gave you. There is also an example subject to look around in.</li>
+  <li>Divide it into <b>subfolders</b>, for example one per chapter.</li>
+  <li>Open a subfolder and add questions and flashcards with <b>Manage content</b>.</li>
+  <li>Enter the date of your exam, if you know it.</li>
+  <li>From then on, open <b>Today</b> each day and click <b>Start</b>.</li>
+</ol>
+
+<h2 id="today">Today</h2>
+<p>This is where the app sets out what to review. It takes the cards you are about to forget and the questions you got wrong. For subjects with an exam date it adds some new questions each day. The estimated time follows your own pace in each subject.</p>
+<p>Below that you find the last seven days, your exams, the topics where you make the most mistakes, and your tasks.</p>
+
+<h2 id="practising">Practising</h2>
+<p>Open a subfolder, choose which topics you want and pick one of these:</p>
+<table>
+  <tr><th>Practise</th><td>You see the explanation right after each answer. A question you got wrong comes back at the end of the set.</td></tr>
+  <tr><th>Exam</th><td>Timed, with a score out of 20 and no explanations until the end. You can turn on negative marking or a higher pass mark.</td></tr>
+  <tr><th>Flashcards</th><td>You turn the card over and say how well you knew it.</td></tr>
+  <tr><th>Match</th><td>You find the pairs that belong together as fast as you can.</td></tr>
+  <tr><th>Sprint</th><td>True or false, for 90 seconds.</td></tr>
+</table>
+<p>What you got wrong comes back in Today after 1, 3 and 10 days. If you stop halfway through a practice set, it is saved and you can continue later.</p>
+<p>For a break there are seven small games under <b>Games</b>: Blocks, Snake, Flappy, Pong, Blast, Barricade and Walls. You can turn their sound off, and there is a list of high scores.</p>
+
+<h2 id="flashcards">Flashcards</h2>
+<div class="shot"><img src="flashcard.jpg" alt="The back of a flashcard, with the question above the answer and four buttons to rate it" loading="lazy"></div>
+<p>After each card you choose Again, Hard, Good or Easy. Under each button you see when the card would come back. The dates come from FSRS, a schedule that estimates how long you remember something. In the settings you can choose a relaxed, normal or thorough pace.</p>
+
+<h2 id="sheet">Cheat sheet, calculators and notes</h2>
+<p>Every subfolder has room for a <b>cheat sheet</b> with your formulas, rules and definitions. You can print it, or cover the answers with <b>Quiz me</b>.</p>
+<p>A <b>calculator</b> works out your own formula, for example U = R · I. In <b>Notes</b> you write a summary with headings, lists and formulas.</p>
+
+<h2 id="timer">Study timer</h2>
+<p>Study in blocks, for example 50 minutes and then a 10-minute break. The time counts towards your statistics, even if you stop early. The timer can stay on top of your other programs as a small window, which helps when you are working in a PDF.</p>
+
+<h2 id="statistics">Statistics</h2>
+<div class="shot"><img src="statistics.jpg" alt="The Statistics page with the weak spots and how far along each subject is" loading="lazy"></div>
+<p>At the top you see how much you did in the last 30 days, compared with the month before. Below that are your weak topics, how far along you are in each subject, the days you studied, the reviews that are coming up and your results.</p>
+
+<h2 id="adding">Adding questions and cards</h2>
+<p>In a subfolder, click <b>Manage content</b>. You can fill in everything one by one, with images if you like, or paste a whole list at once.</p>
+<h3>A list of questions</h3>
+<p>Leave an empty line between questions and put a <code>*</code> after the correct answer.</p>
+<pre>Topic: Diodes
+In which direction does a diode conduct current?
+A) From anode to cathode *
+B) From cathode to anode
+C) In both directions
+Explanation: A diode only lets current through in one direction.
+
+What is 12 V divided by 4 Ω? =&gt; 3 A | 3A</pre>
+<h3>A list of flashcards</h3>
+<p>One card per line, with a semicolon between front and back. Copying from Excel or Quizlet works too.</p>
+<pre>aujourd'hui; today
+la semaine; the week</pre>
+<h3>Formulas</h3>
+<p>Write them between dollar signs, such as <code>$x^2$</code> or <code>$\frac{a}{b}$</code>.</p>
+
+<h2 id="sharing">Sharing a subject</h2>
+<p>Click the three dots next to a subject or subfolder and choose <b>Export</b>. You get a file ending in <code>.swd.json</code> that you can send to someone. Your notes and tasks are in it, your progress is not.</p>
+<p>To open such a file, click <b>Import</b> on the left or drag it into the window. You can make it a new subject or add it to one you already have. What you had stays as it was.</p>
+<p>Only share study material that you made yourself or are allowed to share.</p>
+
+<h2 id="claude">Creating a subject with Claude</h2>
+<p>First <a href="https://github.com/Kubje/StudyWithDaddy#creating-a-subject-with-claude">add the skill to Claude</a>, which you do once. Then, in StudyWithDaddy, click <b>Import</b> and <b>Create a subject with Claude</b>, or drag a PDF into the window.</p>
+<p>Claude writes the questions in the language of your course. Large courses work best one chapter at a time. Check the questions against your course material, because Claude can make mistakes.</p>
+<p>The ZIP file with the skill contains instructions, an example and a script that checks the subject. You may pass it on for free, under the same terms as the app. <i>Vakmaker</i> is Dutch for "subject maker"; the skill itself is in English.</p>
+
+<h2 id="appearance">Appearance</h2>
+<div class="shot"><img src="appearance.jpg" alt="The appearance settings, with the theme and the backgrounds" loading="lazy"></div>
+<p>Under Settings, Appearance you pick light or dark, a background with or without lines, a moving background or your own photo, the accent colour, the glass effect, the font and the text size. <b>Default</b> puts everything back to how it started.</p>
+<p><b>Frames around the blocks</b> is a separate switch that works with every background. With the slider below it you choose how much of the background shows through the frames, also when it moves.</p>
+<p>Did you like the colours from before version 2.7? Choose the background <b>Aurora</b> with <b>Field lines</b>, the purple accent colour, the font <b>Inter</b>, <b>Rounding</b> 100% and <b>Frame transparency</b> 36%.</p>
+<p>If the app feels slow, set <b>Glass refraction</b> to 0 and turn on <b>Calm mode</b>. A moving background asks more of your computer, so it stands still while you practise.</p>
+<p>The language, English or Dutch, is on the same page. What you wrote yourself is not translated.</p>
+
+<h2 id="shortcuts">Shortcuts</h2>
+<table>
+  <tr><th><kbd>Ctrl</kbd> <kbd>K</kbd></th><td>Search the whole app</td></tr>
+  <tr><th><kbd>A</kbd> to <kbd>F</kbd></th><td>Choose an answer (<kbd>1</kbd> to <kbd>6</kbd> works too)</td></tr>
+  <tr><th><kbd>Enter</kbd></th><td>Check, or go to the next one</td></tr>
+  <tr><th><kbd>Space</kbd></th><td>Turn over a flashcard</td></tr>
+  <tr><th><kbd>1</kbd> to <kbd>4</kbd></th><td>Rate a flashcard</td></tr>
+  <tr><th><kbd>T</kbd></th><td>Set the timer</td></tr>
+  <tr><th><kbd>P</kbd></th><td>Start or pause the timer</td></tr>
+  <tr><th><kbd>F11</kbd></th><td>Full screen</td></tr>
+</table>
+<p>The full list is under Settings, Shortcuts, where you can change most of them.</p>
+
+<h2 id="data">Your data</h2>
+<p>Your subjects and progress are only on your own computer, in <code>%APPDATA%\StudyWithDaddy 2</code>. They stay as they are when the app updates. The app uses the internet to look for updates, and when you open a link or send a report yourself.</p>
+<p>If you create a subject with Claude, your files go to Claude under your own account. The app then looks in your Downloads folder for the finished file, for a day at most. It never looks there otherwise.</p>
+<p>Every day you open the app it saves a backup, and it keeps the last fourteen. To move to another computer, make a backup under Settings, Data and restore it there.</p>
+<p>You remove the app under Settings, App and updates. There you choose whether your subjects and progress go too.</p>
+</article>
+</main>
+</div>
+<footer><div class="w">
+  <a href="./">Download</a>
+  <a href="https://github.com/Kubje/StudyWithDaddy">GitHub</a>
+  <a href="https://github.com/Kubje/StudyWithDaddy/issues">Report a problem</a>
+  <a href="https://github.com/Kubje/StudyWithDaddy/blob/main/LICENSE.md">Licence</a>
+</div></footer>
+</body>
+</html>
