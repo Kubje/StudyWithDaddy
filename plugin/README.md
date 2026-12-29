@@ -6,7 +6,9 @@ You need the StudyWithDaddy app to use the result. The app is free and has no ac
 
 ## Adding it to Claude
 
-In the Claude app or on claude.ai, open **Plugins** (or **Customize**, then **Plugins**), click **Add**, choose **Add marketplace** and fill in `Kubje/StudyWithDaddy`. Then add this plugin from the list.
+1. In the Claude app or on claude.ai, open **Plugins** in the sidebar. If you don't see it, open **Customize** first.
+2. Click **Add**, choose **Add marketplace** and fill in `Kubje/StudyWithDaddy`.
+3. Click **StudyWithDaddy subject maker** in the list and add it.
 
 In Claude Code:
 
@@ -14,11 +16,11 @@ In Claude Code:
 /plugin install studywithdaddy --marketplace Kubje/StudyWithDaddy
 ```
 
-In the Claude settings, under **Capabilities**, **Code execution and file creation** must be on.
+The skill needs **Code execution and file creation**, which is normally on. You can check it in the Claude settings, under **Capabilities**.
 
 ## How to use it
 
-In StudyWithDaddy, click **Import** and choose **Create a subject with Claude**. Claude opens with the instructions filled in. You can also ask Claude yourself, with your files attached:
+In StudyWithDaddy, click **Import** and choose **Create a subject with Claude**. Claude opens with the instructions filled in. You can also start in Claude yourself: add your files, type `/` to choose the plugin, or just ask:
 
 - "Make a StudyWithDaddy subject from this PDF. My exam is mostly calculations."
 - "Turn these slides into a StudyWithDaddy subject, with one subfolder per chapter."

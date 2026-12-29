@@ -23,7 +23,7 @@ The [manual](https://kubje.github.io/StudyWithDaddy/manual.html) explains the re
 
 ## Installing
 
-Go to the [download page](https://kubje.github.io/StudyWithDaddy/), or [download the file directly](https://github.com/Kubje/StudyWithDaddy/releases/download/v2.7.2/StudyWithDaddy-Setup-2.7.2.exe).
+Go to the [download page](https://kubje.github.io/StudyWithDaddy/), or [download the file directly](https://github.com/Kubje/StudyWithDaddy/releases/download/v2.7.3/StudyWithDaddy-Setup-2.7.3.exe).
 
 Windows may show a blue window saying it doesn't recognise the app. Choose **More info**, then **Run anyway**. You see that window because the app has no paid certificate.
 
@@ -35,14 +35,13 @@ Claude, the AI assistant by Anthropic, can turn your course material into a subj
 
 Claude needs a plugin for this, which you add once:
 
-1. In Claude, open **Settings**, **Capabilities** and turn on **Code execution and file creation**.
-2. Open **Plugins** in the sidebar. If you see **Customize** instead, open that and go to **Plugins**.
-3. Click **Add**, choose **Add marketplace** and fill in `Kubje/StudyWithDaddy`.
-4. Add the plugin **StudyWithDaddy subject maker** from the list.
+1. In Claude, open **Plugins** in the sidebar.
+2. Click **Add**, choose **Add marketplace** and fill in `Kubje/StudyWithDaddy`.
+3. Click **StudyWithDaddy subject maker** in the list and add it.
 
-Does that not work? Download [the ZIP file](https://github.com/Kubje/StudyWithDaddy/raw/main/skill/studywithdaddy-vakmaker.zip), don't unzip it, and choose **Upload plugin** in step 3.
+If you don't see **Plugins**, open **Customize** first. If creating a subject doesn't work, check under **Settings**, **Capabilities** that **Code execution and file creation** is on. As a last resort, download [the ZIP file](https://github.com/Kubje/StudyWithDaddy/raw/main/skill/studywithdaddy-vakmaker.zip), don't unzip it, and choose **Upload plugin** in step 2.
 
-Then click **Import** in StudyWithDaddy and choose **Create a subject with Claude**. Claude opens with your files and the instructions filled in, and you send them yourself. Once the subject is ready, StudyWithDaddy finds the file in your Downloads folder and asks whether you want to review it.
+Then click **Import** in StudyWithDaddy and choose **Create a subject with Claude**. Claude opens with your files and the instructions filled in, and you send them yourself. Once the subject is ready, StudyWithDaddy finds the file in your Downloads folder and asks whether you want to review it. You can also start in Claude yourself: type `/` in a chat and choose the plugin.
 
 Claude can make mistakes, so check the questions against your course.
 
