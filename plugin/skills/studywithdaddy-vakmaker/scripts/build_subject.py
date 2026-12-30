@@ -17,6 +17,14 @@ warn = WARNINGS.append
 short = lambda s, n=60: (str(s).replace("\n", " ")[:n] + "…") if len(str(s)) > n else str(s).replace("\n", " ")
 norm = lambda s: re.sub(r"\s+", "", str(s).lower()).replace(",", ".")
 
+HALF = re.compile("[\ud800-\udfff]")
+def whole(o, where, say):
+    """Half an emoji cannot be saved. Reports where one is and puts a � there, so that the other checks can go on."""
+    if isinstance(o, list): return [whole(x, where, say) for x in o]
+    if isinstance(o, dict): return {whole(k, where, say): whole(v, where, say) for k, v in o.items()}
+    if not isinstance(o, str) or not HALF.search(o): return o
+    o = HALF.sub("\ufffd", o); at = o.index("\ufffd"); say(f"{where}: half an emoji or other character, shown here as �: “{short(o[max(0, at - 30):])}”"); return o
+
 def hid(pre, *parts_):
     return pre + hashlib.sha1("|".join(map(str, parts_)).encode()).hexdigest()[:12]
 
@@ -381,9 +389,36 @@ def merge(a, b):
 
 SIG = {"q": lambda q: norm(q["question"]) + "|" + "|".join(sorted(map(norm, q.get("options", [])))), "fc": lambda c: norm(c["cat"]) + "|" + norm(c["front"]), "cs": lambda c: norm(c["title"]), "calc": lambda c: norm(c["name"]), "todo": lambda t: norm(t["t"]), "links": lambda l: l["u"]}
 NAMES = {"q": "question", "fc": "flashcard", "cs": "cheat sheet title", "calc": "calculator", "todo": "task", "links": "link"}
+TEXTS = {"q": "topic question hint explanation img", "fc": "cat front back img img2", "cs": "title badge", "calc": "name desc", "todo": "t", "links": "t u"}
+def sound(f):
+    """For --verify: a file from elsewhere can be damaged. Reports what is wrong and leaves it out, like the app does, so that the rest can still be checked."""
+    def listed(o, k, kind, where):
+        v = o.get(k); good = [x for x in v if isinstance(x, kind)] if isinstance(v, list) else []
+        if v is not None and (not isinstance(v, list) or len(good) < len(v)): error(f"{where}: '{k}' is damaged" + (f" ({len(v) - len(good)} of {len(v)} items)" if isinstance(v, list) else ""))
+        o[k] = good; return good
+    def texts(o, ks, where):
+        for k in ks.split():
+            if not isinstance(o.get(k, ""), str): error(f"{where}: '{k}' must be text")
+            if not isinstance(o.get(k), str): o[k] = ""
+    def holder(o, k, where):
+        if not isinstance(o.get(k), dict): error(f"{where}: '{k}' is missing or damaged"); o[k] = {}
+        return o[k]
+    if not isinstance(f, dict) or f.get("app") != "StudyWithDaddy" or f.get("kind") != "subject": error("this is not a StudyWithDaddy subject file"); return None
+    texts(holder(f, "subject", "file"), "name", "subject"); f.setdefault("imgs", {}); holder(f, "imgs", "file")
+    for n, p in enumerate(listed(f, "parts", dict, "file"), 1):
+        texts(p, "name", f"subfolder {n}"); w = f"subfolder '{p['name'] or n}'"; d = holder(p, "data", w); listed(d, "topics", str, w); texts(d, "notes", w)
+        for k, ks in TEXTS.items():
+            for i, x in enumerate(listed(d, k, dict, w), 1):
+                u = f"{w}, {NAMES[k]} {i}"; texts(x, ks, u)
+                if not isinstance(x.get("id"), (str, int)): x["id"] = f"{k}~{i}"     # the app then makes one itself
+                if k == "cs": listed(x, "points", str, u)
+                if k == "q":
+                    x["type"] = "input" if x.get("type") == "input" else "mc"; listed(x, "acceptedAnswers" if x["type"] == "input" else "options", str, u); c = x.get("correctIndex")
+                    if x["type"] == "mc" and type(c) is not int: x["correctIndex"] = -1
+    return f
+
 def verify(f, building=True):
     """Checks the final result; also works on an export from the app."""
-    if f.get("app") != "StudyWithDaddy" or f.get("kind") != "subject": error("this is not a StudyWithDaddy subject file"); return
     if not f.get("parts"): error("the file has no content")
     for p in f.get("parts", []):
         d, sub = p["data"], p["name"]
@@ -397,8 +432,12 @@ def verify(f, building=True):
                 if x["id"] in ids: error(f"subfolder '{sub}': duplicate id {x['id']}")
                 ids.add(x["id"])
         for q in d.get("q", []):
-            if q.get("type") == "mc" and not (isinstance(q.get("options"), list) and len(q["options"]) >= 2 and 0 <= q.get("correctIndex", -1) < len(q["options"])): error(f"subfolder '{sub}': multiple-choice question is not valid: {short(q.get('question'))}")
-            if q.get("type") == "input" and not q.get("acceptedAnswers"): error(f"subfolder '{sub}': type-in question without an answer: {short(q.get('question'))}")
+            v, what = q["question"], ""
+            if not v.strip(): what = "a question without text"
+            elif q["type"] == "input": what = "" if any(x.strip() for x in q["acceptedAnswers"]) else "a type-in question without an answer"
+            elif len(q["options"]) < 2 or not all(x.strip() for x in q["options"]): what = "a multiple-choice question with an empty option or fewer than two options"
+            elif not 0 <= q["correctIndex"] < len(q["options"]): what = "a multiple-choice question without a correct answer"
+            if what: error(f"subfolder '{sub}': {what}, so the app leaves it out of practice: “{short(v)}”")
             if not building: check_plain(f"subfolder '{sub}', question “{short(q.get('question'), 45)}”", *[x for x in [q.get("question"), q.get("hint"), q.get("explanation"), *(q["options"] if isinstance(q.get("options"), list) else [])] if isinstance(x, str)])
         if not building:
             for c in d.get("fc", []): check_plain(f"subfolder '{sub}', flashcard “{short(c.get('front'), 45)}”", c.get("front") or "", c.get("back") or "")
@@ -434,16 +473,16 @@ def finish(ok):
 
 def main():
     for s in (sys.stdout, sys.stderr):
-        try: s.reconfigure(encoding="utf-8")
+        try: s.reconfigure(encoding="utf-8", errors="replace")
         except Exception: pass
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("sources", nargs="*"); ap.add_argument("-o", "--out"); ap.add_argument("--verify", metavar="FILE"); a = ap.parse_args()
-    def load(p):
-        try: return json.load(open(p, encoding="utf-8-sig"))
+    def load(p, say=error):
+        try: return whole(json.load(open(p, encoding="utf-8-sig")), os.path.basename(p), say)
         except Exception as e: print(f"ERROR: {p} cannot be read: {e}"); sys.exit(1)
     if a.verify:
-        f = load(a.verify); verify(f, False)
-        if f.get("kind") == "subject" and f.get("parts"): report(f)
+        f = sound(load(a.verify, warn))
+        if f: verify(f, False); report(f)
         finish("")
     if not a.sources or not a.out: ap.error("give at least one source file and -o OUTPUT")
     subject, parts, imgs = {}, {}, {}
@@ -451,7 +490,7 @@ def main():
         b, nm = load(p), os.path.basename(p)
         if not isinstance(b, dict): error(f"{nm}: must be an object"); continue
         b = modern(b, nm); v = b.get("subject") if isinstance(b.get("subject"), dict) else {}
-        if subject and v.get("name") and v["name"].strip() != subject.get("name", "").strip(): error(f"{nm}: subject name '{v['name']}' differs from '{subject.get('name')}'")
+        if subject and v.get("name") and str(v["name"]).strip() != str(subject.get("name") or "").strip(): error(f"{nm}: subject name '{v['name']}' differs from '{subject.get('name')}'")
         subject = {**v, **subject}; sub = text(b.get("subfolder"), 60, nm, "subfolder", True); check_bare(nm, "subfolder", sub); d = build_part(b, os.path.dirname(os.path.abspath(p)), imgs, nm)
         similar = [k for k in parts if k != sub and norm(k) == norm(sub)]
         if similar: error(f"{nm}: subfolders '{sub}' and '{similar[0]}' differ only in spelling; use one name")
@@ -460,7 +499,7 @@ def main():
     unknown = set(subject) - set("name description icon colour exam no_subfolders".split())
     if unknown: error(f"subject: unknown field {', '.join(sorted(unknown))}")
     ic, col, ex = subject.get("icon") or "book", subject.get("colour") or "#2563EB", subject.get("exam") or ""
-    if ic not in ICONS: error(f"icon '{ic}' does not exist (see references/format.md)")
+    if not isinstance(ic, str) or ic not in ICONS: error(f"icon '{ic}' does not exist (see references/format.md)")
     if not re.fullmatch(r"#[0-9a-fA-F]{6}", str(col)): error(f"colour '{col}' must look like #RRGGBB")
     if ex and not valid_date(ex): error("exam must be YYYY-MM-DD")
     if subject.get("no_subfolders") and len(parts) > 1: error("'no_subfolders' is not possible with several subfolders")
@@ -479,8 +518,15 @@ def main():
     if size > 1500000: warn(f"a lot of text ({size // 1024} KB); the app has limited storage, consider splitting it")
     out = a.out if a.out.endswith(".swd.json") else re.sub(r"(\.swd)?(\.json)?$", "", a.out) + ".swd.json"
     if not ERRORS:
-        json.dump(f, open(out, "w", encoding="utf-8"), ensure_ascii=False)
-        report(f); print(f"  Written: {out} ({os.path.getsize(out) // 1024 + 1} KB)\n")
+        data, h = json.dumps(f, ensure_ascii=False).encode("utf-8"), None     # complete before the file is opened
+        try:
+            with open(out, "wb") as h: h.write(data)
+        except OSError as e:
+            error(f"{out} cannot be written: {e.strerror or e}")
+            if h:     # the disk is full, for example: do not leave half a file behind
+                try: os.remove(out)
+                except OSError: warn(f"{out} is incomplete; delete it")
+        else: report(f); print(f"  Written: {out} ({len(data) // 1024 + 1} KB)\n")
     finish("Ready to import.")
 
 if __name__ == "__main__": main()

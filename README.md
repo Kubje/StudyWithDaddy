@@ -23,7 +23,7 @@ The [manual](https://kubje.github.io/StudyWithDaddy/manual.html) explains the re
 
 ## Installing
 
-Go to the [download page](https://kubje.github.io/StudyWithDaddy/), or [download the file directly](https://github.com/Kubje/StudyWithDaddy/releases/download/v2.7.3/StudyWithDaddy-Setup-2.7.3.exe).
+Go to the [download page](https://kubje.github.io/StudyWithDaddy/), or [download the file directly](https://github.com/Kubje/StudyWithDaddy/releases/download/v2.7.4/StudyWithDaddy-Setup-2.7.4.exe).
 
 Windows may show a blue window saying it doesn't recognise the app. Choose **More info**, then **Run anyway**. You see that window because the app has no paid certificate.
 

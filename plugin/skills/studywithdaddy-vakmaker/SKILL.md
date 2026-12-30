@@ -127,6 +127,6 @@ When importing, the app skips what is already there word for word, and it never 
 - **New subfolder:** make a file with only that subfolder.
 - **Adding:** make a file with only the new content, using the name of the existing subfolder. Leave out `notes` if there is nothing new in them; changed notes are placed below the old ones.
 - **Improving:** a changed question ends up next to the old one. Tell the user which old question to delete in the app, or let them make the correction themselves: open the subfolder and choose **Manage content**.
-- If the user wants to know what is already in there, ask for an export of the subject and look at it with `--verify`. In the app: the three dots next to the subject in the sidebar, **Export**.
+- If the user wants to know what is already in there, ask for an export of the subject and look at it with `--verify`. In the app: the three dots next to the subject in the sidebar, **Export**. The script also names the questions that the app leaves out of practice, for example because no correct answer is marked. The user completes those under **Manage content**.
 
 If the user asks for changes to the app itself (appearance, games, features), that falls outside this skill.

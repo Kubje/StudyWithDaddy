@@ -1,7 +1,7 @@
 {
   "name": "studywithdaddy",
   "displayName": "StudyWithDaddy subject maker",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Turns your course material into a subject for StudyWithDaddy, a free study app for Windows: practice questions, flashcards, a cheat sheet, calculators and notes, in one import file.",
   "author": { "name": "Kubje", "url": "https://github.com/Kubje" },
   "homepage": "https://kubje.github.io/StudyWithDaddy/",
